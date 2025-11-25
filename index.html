@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Académico</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>Gestion de Estudiantes</h1>
+    </header>
+
+    <section id="panelRegistro" class="panel">
+
+        <div class="bloque">
+            <legend>Datos del estudiante</legend>
+
+            <label>Nombre</label>
+            <input type="text" id="txtNombre">
+
+            <label>Apellido</label>
+            <input type="text" id="txtApellido">
+
+            <label>Edad</label>
+            <input type="number" id="txtEdad">
+
+            <label>Programa academico</label>
+            <select id="selCarrera">
+                <option value="">Seleccione una carrera</option>
+            </select>
+
+            <label>Estrato</label>
+            <input type="number" id="txtEstrato" placeholder="Estrato">
+        </div>
+
+        <div class="acciones">
+            <button id="btnGuardar">Registrar</button>
+            <button id="btnVerLista">Listar estudiantes</button>
+        </div>
+
+    </section>
+
+    <section id="panelListado" class="panel oculto">
+
+        <h2>Listado General</h2>
+
+        <table class="tabla">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Edad</th>
+                    <th>Carrera</th>
+                    <th>Estrato</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpoTabla"></tbody>
+        </table>
+
+        <div class="acciones">
+            <input id="txtEliminar" type="number" placeholder="ID a eliminar">
+            <button id="btnEliminar">Eliminar</button>
+        </div>
+
+        <button id="btnRegresar" class="regresar">Volver al registro</button>
+
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

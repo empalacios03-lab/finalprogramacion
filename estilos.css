@@ -1,0 +1,114 @@
+body {
+    background: #eef2f5;
+    font-family: monospace;
+    margin: 0;
+    padding: 0;
+}
+
+.encabezado {
+    background: #a70808;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+}
+
+.panel {
+    width: 90%;
+    max-width: 480px;
+    margin: 25px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.oculto {
+    display: none;
+}
+
+.bloque {
+    border: 2px solid #d9d9d9;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.bloque legend {
+    font-weight: bold;
+    color: #ef2d2d;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 3px;
+    border-radius: 6px;
+    border: 1px solid #bfbfbf;
+    font-size: 15px;
+    background-color: #fdfdfd;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #460202;
+}
+
+.acciones {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #a91b1b;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.2s;
+    margin: 5px;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #650e0e;
+}
+
+.regresar {
+    width: 100%;
+    margin-top: 15px;
+    background: #ee7607;
+}
+
+.regresar:hover {
+    background: #db7500;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+table th {
+    background: #a91b1b;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    border-bottom: 1px solid #cccccc;
+    padding: 8px;
+    text-align: center;
+}
+
+table tr:hover {
+    background: #f3f6fa;
+}
